@@ -82,6 +82,3 @@
      Follow the guidelines on the [Contributing](contributing) page to contribute to the project.
      ```
 
-### Follow-up Steps
-- Review and refine the wiki content based on user feedback.
-- Regularly update the wiki to reflect any changes in the project.
